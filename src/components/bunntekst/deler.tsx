@@ -126,8 +126,8 @@ export function Bunnlinje({ className }: { className?: string }) {
           Vilkår
         </Link>{" "}
         · Levert av{" "}
-        <a href="https://www.idweb.no" target="_blank" rel="noopener" className="underline decoration-1 underline-offset-2 hover:text-white">
-          idweb
+        <a href="https://www.ilyassolutions.no" target="_blank" rel="noopener" className="underline decoration-1 underline-offset-2 hover:text-white">
+          Ilyas Solutions
         </a>
       </p>
       <p className="max-w-[70ch] md:text-center">
